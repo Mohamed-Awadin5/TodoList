@@ -6,30 +6,45 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		FF34A30A2EE22E0300D654B2 /* Task.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF34A2EE2EE22E0300D654B2 /* Task.swift */; };
+		FF34A30B2EE22E0300D654B2 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF34A2F02EE22E0300D654B2 /* HomeViewController.swift */; };
+		FF34A30C2EE22E0300D654B2 /* TaskTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF34A2F12EE22E0300D654B2 /* TaskTableViewCell.swift */; };
+		FF34A30D2EE22E0300D654B2 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF34A2F42EE22E0300D654B2 /* HomeViewModel.swift */; };
+		FF34A30E2EE22E0300D654B2 /* NewTaskViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF34A2F72EE22E0300D654B2 /* NewTaskViewController.swift */; };
+		FF34A30F2EE22E0300D654B2 /* LocalStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF34A2FB2EE22E0300D654B2 /* LocalStorage.swift */; };
+		FF34A3102EE22E0300D654B2 /* LocalStorageProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF34A2FC2EE22E0300D654B2 /* LocalStorageProtocol.swift */; };
+		FF34A3112EE22E0300D654B2 /* UIView+extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF34A2FE2EE22E0300D654B2 /* UIView+extension.swift */; };
+		FF34A3122EE22E0300D654B2 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF34A2FF2EE22E0300D654B2 /* ViewController.swift */; };
+		FF34A3132EE22E0300D654B2 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF34A3012EE22E0300D654B2 /* AppDelegate.swift */; };
+		FF34A3142EE22E0300D654B2 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF34A3062EE22E0300D654B2 /* SceneDelegate.swift */; };
+		FF34A3152EE22E0300D654B2 /* TodoList.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = FF34A3072EE22E0300D654B2 /* TodoList.xcdatamodeld */; };
+		FF34A3162EE22E0300D654B2 /* TaskTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = FF34A2F22EE22E0300D654B2 /* TaskTableViewCell.xib */; };
+		FF34A3172EE22E0300D654B2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FF34A3022EE22E0300D654B2 /* Assets.xcassets */; };
+		FF34A3192EE22E0300D654B2 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FF34A3052EE22E0300D654B2 /* LaunchScreen.storyboard */; };
+		FFD887432EDFBBCF0027A32E /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FFD887422EDFBBCF0027A32E /* Main.storyboard */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		FF34A2EE2EE22E0300D654B2 /* Task.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Task.swift; sourceTree = "<group>"; };
+		FF34A2F02EE22E0300D654B2 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		FF34A2F12EE22E0300D654B2 /* TaskTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskTableViewCell.swift; sourceTree = "<group>"; };
+		FF34A2F22EE22E0300D654B2 /* TaskTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TaskTableViewCell.xib; sourceTree = "<group>"; };
+		FF34A2F42EE22E0300D654B2 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		FF34A2F72EE22E0300D654B2 /* NewTaskViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewTaskViewController.swift; sourceTree = "<group>"; };
+		FF34A2FB2EE22E0300D654B2 /* LocalStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalStorage.swift; sourceTree = "<group>"; };
+		FF34A2FC2EE22E0300D654B2 /* LocalStorageProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalStorageProtocol.swift; sourceTree = "<group>"; };
+		FF34A2FE2EE22E0300D654B2 /* UIView+extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIView+extension.swift"; sourceTree = "<group>"; };
+		FF34A2FF2EE22E0300D654B2 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		FF34A3012EE22E0300D654B2 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		FF34A3022EE22E0300D654B2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FF34A3032EE22E0300D654B2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FF34A3042EE22E0300D654B2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		FF34A3062EE22E0300D654B2 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		FF34A3092EE22E0300D654B2 /* TodoList.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = TodoList.xcdatamodel; sourceTree = "<group>"; };
 		FFD887092EDFBBCF0027A32E /* TodoList.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TodoList.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FFD887412EDFBBCF0027A32E /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Main.storyboard; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		FFD8871E2EDFBBCF0027A32E /* Exceptions for "TodoList" folder in "TodoList" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = FFD887082EDFBBCF0027A32E /* TodoList */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		FFD8870B2EDFBBCF0027A32E /* TodoList */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				FFD8871E2EDFBBCF0027A32E /* Exceptions for "TodoList" folder in "TodoList" target */,
-			);
-			path = TodoList;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		FFD887062EDFBBCF0027A32E /* Frameworks */ = {
@@ -42,10 +57,106 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		FF34A2EF2EE22E0300D654B2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FF34A2EE2EE22E0300D654B2 /* Task.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FF34A2F32EE22E0300D654B2 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				FF34A2F02EE22E0300D654B2 /* HomeViewController.swift */,
+				FF34A2F12EE22E0300D654B2 /* TaskTableViewCell.swift */,
+				FF34A2F22EE22E0300D654B2 /* TaskTableViewCell.xib */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		FF34A2F52EE22E0300D654B2 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				FF34A2F42EE22E0300D654B2 /* HomeViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		FF34A2F62EE22E0300D654B2 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				FF34A2F32EE22E0300D654B2 /* View */,
+				FF34A2F52EE22E0300D654B2 /* ViewModel */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		FF34A2F82EE22E0300D654B2 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				FF34A2F72EE22E0300D654B2 /* NewTaskViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		FF34A2F92EE22E0300D654B2 /* NewTask */ = {
+			isa = PBXGroup;
+			children = (
+				FF34A2F82EE22E0300D654B2 /* View */,
+			);
+			path = NewTask;
+			sourceTree = "<group>";
+		};
+		FF34A2FA2EE22E0300D654B2 /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				FF34A2F62EE22E0300D654B2 /* Home */,
+				FF34A2F92EE22E0300D654B2 /* NewTask */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		FF34A2FD2EE22E0300D654B2 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				FF34A2FB2EE22E0300D654B2 /* LocalStorage.swift */,
+				FF34A2FC2EE22E0300D654B2 /* LocalStorageProtocol.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		FF34A3002EE22E0300D654B2 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				FF34A2FE2EE22E0300D654B2 /* UIView+extension.swift */,
+				FF34A2FF2EE22E0300D654B2 /* ViewController.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		FF34A3082EE22E0300D654B2 /* TodoList */ = {
+			isa = PBXGroup;
+			children = (
+				FF34A2EF2EE22E0300D654B2 /* Models */,
+				FF34A2FA2EE22E0300D654B2 /* Modules */,
+				FF34A2FD2EE22E0300D654B2 /* Storage */,
+				FF34A3002EE22E0300D654B2 /* Utilities */,
+				FF34A3012EE22E0300D654B2 /* AppDelegate.swift */,
+				FF34A3022EE22E0300D654B2 /* Assets.xcassets */,
+				FF34A3032EE22E0300D654B2 /* Info.plist */,
+				FF34A3052EE22E0300D654B2 /* LaunchScreen.storyboard */,
+				FF34A3062EE22E0300D654B2 /* SceneDelegate.swift */,
+				FF34A3072EE22E0300D654B2 /* TodoList.xcdatamodeld */,
+				FFD887422EDFBBCF0027A32E /* Main.storyboard */,
+			);
+			path = TodoList;
+			sourceTree = "<group>";
+		};
 		FFD887002EDFBBCF0027A32E = {
 			isa = PBXGroup;
 			children = (
-				FFD8870B2EDFBBCF0027A32E /* TodoList */,
+				FF34A3082EE22E0300D654B2 /* TodoList */,
 				FFD8870A2EDFBBCF0027A32E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -72,9 +183,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				FFD8870B2EDFBBCF0027A32E /* TodoList */,
 			);
 			name = TodoList;
 			packageProductDependencies = (
@@ -122,6 +230,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FFD887432EDFBBCF0027A32E /* Main.storyboard in Resources */,
+				FF34A3162EE22E0300D654B2 /* TaskTableViewCell.xib in Resources */,
+				FF34A3172EE22E0300D654B2 /* Assets.xcassets in Resources */,
+				FF34A3192EE22E0300D654B2 /* LaunchScreen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -132,10 +244,41 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FF34A30A2EE22E0300D654B2 /* Task.swift in Sources */,
+				FF34A30B2EE22E0300D654B2 /* HomeViewController.swift in Sources */,
+				FF34A30C2EE22E0300D654B2 /* TaskTableViewCell.swift in Sources */,
+				FF34A30D2EE22E0300D654B2 /* HomeViewModel.swift in Sources */,
+				FF34A30E2EE22E0300D654B2 /* NewTaskViewController.swift in Sources */,
+				FF34A30F2EE22E0300D654B2 /* LocalStorage.swift in Sources */,
+				FF34A3102EE22E0300D654B2 /* LocalStorageProtocol.swift in Sources */,
+				FF34A3112EE22E0300D654B2 /* UIView+extension.swift in Sources */,
+				FF34A3122EE22E0300D654B2 /* ViewController.swift in Sources */,
+				FF34A3132EE22E0300D654B2 /* AppDelegate.swift in Sources */,
+				FF34A3142EE22E0300D654B2 /* SceneDelegate.swift in Sources */,
+				FF34A3152EE22E0300D654B2 /* TodoList.xcdatamodeld in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		FF34A3052EE22E0300D654B2 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FF34A3042EE22E0300D654B2 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		FFD887422EDFBBCF0027A32E /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FFD887412EDFBBCF0027A32E /* Main.storyboard */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		FFD887202EDFBBCF0027A32E /* Debug */ = {
@@ -333,6 +476,19 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		FF34A3072EE22E0300D654B2 /* TodoList.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				FF34A3092EE22E0300D654B2 /* TodoList.xcdatamodel */,
+			);
+			currentVersion = FF34A3092EE22E0300D654B2 /* TodoList.xcdatamodel */;
+			path = TodoList.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = FFD887012EDFBBCF0027A32E /* Project object */;
 }
